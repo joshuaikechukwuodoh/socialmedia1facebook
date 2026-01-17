@@ -4,7 +4,7 @@ import (
 	"log"
 	"os"
 
-	"fiber-social-api/models"
+	"github.com/joshuaikechukwuodoh/fiber-social-api/models"
 
 	"gorm.io/driver/postgres"
 	"gorm.io/gorm"
